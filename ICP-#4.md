@@ -33,7 +33,7 @@ The above results show that the female ratio of survival is high compared to mal
 
 _From the code, I used the link above to download the glass dataset and load the dataset in Python. Then, set x and y for preparing the training._
 
-**2.Use train_test_splitto create training and testing part**
+**2.Use train_test_split to create training and testing part**
 
 ![](https://github.com/koushikkatakam1995/Python-DeepLearning_ICP/blob/master/ICP4/Documentation/Program2_Code_2.JPG)
 
