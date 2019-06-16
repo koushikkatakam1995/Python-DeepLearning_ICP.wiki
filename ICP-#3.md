@@ -91,7 +91,7 @@ _Using NumPy create random vector of size 15 having only Integers in the range 1
 
 ![](https://github.com/koushikkatakam1995/Python-DeepLearning_ICP/blob/master/ICP3/Documentation/Program3_Code.JPG)
 
-**I used the numpy where and amax to replace maximum value in the vector list by 0**
+**I used the numpy here and amax to replace maximum value in the vector list by 0**
 
 **Results:**
 ![](https://github.com/koushikkatakam1995/Python-DeepLearning_ICP/blob/master/ICP3/Documentation/Program3_Output.JPG)
