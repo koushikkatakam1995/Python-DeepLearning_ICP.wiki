@@ -18,6 +18,15 @@ _The goals of the ICP 4:_
 
 **Program 1**
 
+_find the correlation between ‘survived’(target column) and ‘sex’ column for the Titanic use case in class. Do you think we should keep this feature?_
+
+Results:
+![](https://github.com/koushikkatakam1995/Python-DeepLearning_ICP/blob/master/ICP4/Documentation/Program1_Output.JPG)
+
+The above results show that the female ratio of survival is high compared to male. So, this clearly shows that the female have higher chance of survival. This feature is thus important and has to be kept in future.
+
+**Program 2**
+
 **1.Implementing Naïve Bayes method using scikit-learn libraryUse dataset available in [https://umkc.box.com/s/ea6wn1cidukan67t02j60nmp1ljln3kd](https://umkc.box.com/s/ea6wn1cidukan67t02j60nmp1ljln3kd)**
 
 ![](https://github.com/koushikkatakam1995/Python-DeepLearning_ICP/blob/master/ICP4/Documentation/Program2_Code_1.JPG)
@@ -37,7 +46,7 @@ _Based on the question requirement, I used Naive bayes to train the glass data, 
 ![](https://github.com/koushikkatakam1995/Python-DeepLearning_ICP/blob/master/ICP4/Documentation/Program2_Output.JPG)
 
 
-**Program 2**
+**Program 3**
 
 **1.Implementing Linear SVM method using scikit-learn library**
 
@@ -62,7 +71,7 @@ _Based on the question requirement, I used Linear SVM to train the glass data, a
 So, compare the result with the Naive Bayes in the first question, the SVM got better accuracy.
 The reason is pretty simple and obvious. Because SVM is stronger for snippets than for longer documents.
 
-**Program 3**
+**Program 4**
 
 **1.Implementing RBF Kernel method using scikit-learn library**
 
