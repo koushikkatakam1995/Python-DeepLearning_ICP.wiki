@@ -89,4 +89,4 @@ _Based on the question requirement, I used RBF Kernel to train the glass data, a
 
 ****How the result changed?****
 
-The accuracy of Linear SVM is 0.4 where as the accuracy of SVM using RBF Kernel SVM is 0.58 which increased as because the linear SVM generally separates the data in a linear manner where as the RBF kernel generally separates the data in higher dimensions and then seperates the data linearly.
+The accuracy of Linear SVM is 0.4 where as the accuracy of SVM using RBF Kernel is 0.58 which increased as because the linear SVM generally separates the data in a linear manner where as the RBF kernel generally separates the data in higher dimensions and then seperates the data linearly.
