@@ -32,7 +32,7 @@ The values of the nulls are replaced by the mean using the .mean() function.
 **Use the elbow method to find a good number of clusters with the KMeans algorithm**
 
 The Elbow method is used for calculating the optimal number of clusters with KMeams Algorithm, it takes a list and then in the range of clusters from 1 to 7 (it can be any number) apply KMeans for every iteration like applying Kmeans for K = 1 cluster, K = 2 clusters and so on. When applied the KMeans to all the clusters the mean is appended to the list.
-Form the obtained mean a optimal cluster is found and plotted.
+From the obtained mean a optimal cluster is found and plotted.
 
 ![](https://github.com/koushikkatakam1995/Python-DeepLearning_ICP/blob/master/ICP6/Documentation/Program1_Code3.JPG)
 
