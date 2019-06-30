@@ -122,7 +122,7 @@ Fitting different models for the three different tasks.
 
 ![](https://github.com/koushikkatakam1995/Python-DeepLearning_ICP/blob/master/ICP7/Documentation/Program3_Code4.JPG)
 
-Creating the test test from the given dataset.
+Creating the test from the given dataset.
 
 ![](https://github.com/koushikkatakam1995/Python-DeepLearning_ICP/blob/master/ICP7/Documentation/Program3_Code5.JPG) 
 
