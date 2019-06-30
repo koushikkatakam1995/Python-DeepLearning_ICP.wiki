@@ -144,7 +144,7 @@ Validating using KNN.
 
 ![](https://github.com/koushikkatakam1995/Python-DeepLearning_ICP/blob/master/ICP7/Documentation/Program3_Output.JPG)
 
-* The accuracy for Bigrams is decreased as we are increasing the features resulting in overfitting the model, where as when we use the stop words, the model accuracy increased as the model has deceased its features.
+* The accuracy for Bigrams is decreased as we are increasing the features resulting in overfitting the model, where as when we use the stop words, the model accuracy has increased as the model has deceased its features.
 
 * Among all the models, KNN has gained high accuracy. 
 
