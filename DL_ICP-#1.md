@@ -33,6 +33,36 @@ Here is the output of the above code in which the accuracy got reduced. Initiall
 
 _Change the data source to Breast Cancer dataset * available in the source folder and make required changes_
 
+**Dataset Link:** [https://github.com/koushikkatakam1995/Python-DeepLearning_ICP/blob/master/DL_ICP1/Source/Breas%20Cancer.csv](https://github.com/koushikkatakam1995/Python-DeepLearning_ICP/blob/master/DL_ICP1/Source/Breas%20Cancer.csv)
+
+The Breast cancer dataset is designated to predict if the patient has Malignant(M) or Benign(B).
+
+**Importing required libraries:**
+
+![](https://github.com/koushikkatakam1995/Python-DeepLearning_ICP/blob/master/DL_ICP1/Documentation/Program2_Code1.JPG)
+
+**Creating features and Target:**
+
+![](https://github.com/koushikkatakam1995/Python-DeepLearning_ICP/blob/master/DL_ICP1/Documentation/Program2_Code2.JPG)
+
+Here as the target label is either M or B, so we are using label encoder function to convert them into numeric features.
+
+**Splitting the data and fitting the model:**
+
+![](https://github.com/koushikkatakam1995/Python-DeepLearning_ICP/blob/master/DL_ICP1/Documentation/Program2_Code3.JPG)
+
+Here the number of input dimensions are 29 and we have given 30 neurons to the first hidden layer, with an activation function Relu, then an output layer with 1 neuron.
+
+**Calculation of Metrics:**
+
+![](https://github.com/koushikkatakam1995/Python-DeepLearning_ICP/blob/master/DL_ICP1/Documentation/Program2_Code4.JPG)
+
+**Output:**
+
+![](https://github.com/koushikkatakam1995/Python-DeepLearning_ICP/blob/master/DL_ICP1/Documentation/Program2_Output.JPG)
+
+
+
 
 
 
