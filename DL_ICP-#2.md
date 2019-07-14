@@ -7,7 +7,7 @@ Koushik Katakam – 11
 
 _The goals of the DL-ICP 1:_
 
-Keras Basics, Tensorflow
+MNIST Dataset
 
 **Technologies Used:**
 
