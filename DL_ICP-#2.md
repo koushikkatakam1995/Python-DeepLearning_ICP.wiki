@@ -5,7 +5,7 @@ Koushik Katakam – 11
 
 **Goals:**
 
-_The goals of the DL-ICP 1:_
+_The goals of the DL-ICP 2:_
 
 MNIST Dataset
 
